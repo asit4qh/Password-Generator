@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+    outline: none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+html,body{
+    background-color: rgb(50, 43, 34);
+}
+input, button{
+    border: none;
+}
+.main-container,.upper-container,.lower-container,.container-1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.main-container{
+    flex-direction: column;
+    margin-top: 4%;
+}
+.main-container h1{
+    font-size: 30px;
+    margin-bottom: 30px;
+    color: burlywood;
+}
+.upper-container{
+    gap: 0;
+    margin-bottom: 15px;
+}
+.password{
+    padding: 8px 7px;
+    width: 290px;
+}
+button{
+    background-color: blue;
+    color: white;
+    padding: 8px 7px;
+}
+.lower-container{
+    gap: 10px;
+}
+.container-1{
+    gap: 7px;
+}
+.labels{
+    font-size: 14px;
+    color: rgb(249, 234, 234);
+}
+.checkbox{
+    width: 25px;
+}
+.range{
+    width: 90px;
+    height: 6px;
+}
